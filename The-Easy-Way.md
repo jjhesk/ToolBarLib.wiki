@@ -1,5 +1,4 @@
-Easy builder implementation, please put these code before the ```setSupportActionBar``` and after findByid for the ```
-import android.support.v7.widget.Toolbar;```
+Easy builder implementation, please put these code before the ```setSupportActionBar``` and after findByid for the ``` android.support.v7.widget.Toolbar;```
 
 ```java
 
