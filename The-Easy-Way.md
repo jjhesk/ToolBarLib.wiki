@@ -1,4 +1,4 @@
-Easy builder implementation
+Easy builder implementation, please put these code before the ```setSupportActionBar``` and after findByid for the ```supprtV7widget.ToolBar```
 
 ```java
 
