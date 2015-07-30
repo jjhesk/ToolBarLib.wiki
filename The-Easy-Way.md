@@ -31,7 +31,7 @@ Easy builder implementation, please put these code before the ```setSupportActio
                     .background(R.drawable.hb_white_normal_border)
                     .burgerIcon(R.mipmap.ic_action_menu)
                     .searchView(SearchCustom.LAYOUT.classic_3)
-                    .build(this, tb);
+                    .build(tb);
 
         } catch (Exception e) {
             e.printStackTrace();
